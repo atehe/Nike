@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Network Response Downloader</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="tab-container">
+        <button class="tab-btn active" data-tab="regular">Regular</button>
+        <button class="tab-btn" data-tab="adhoc">Adhoc</button>
+      </div>
+
+      <label for="project">Project Name:</label>
+      <div id="project-wrapper">
+        <select id="project" class="dropdown"></select>
+      </div>
+      <br />
+      <label for="requestPattern">Request Pattern:</label>
+      <input type="text" id="requestPattern" />
+      <br />
+      <label for="filename">Response Filename:</label>
+      <input type="text" id="filename" />
+      <br />
+      <label for="filetype">Response Type:</label>
+      <select id="filetype" name="filetype">
+        <option value="json">JSON</option>
+        <option value="html">HTML</option>
+        <option value="txt">TXT</option>
+      </select>
+      <br />
+
+      <div class="s3-switch-container">
+        <span class="s3-switch-label">Send download to s3:</span>
+        <label class="s3-switch">
+          <input type="checkbox" id="s3ModeSwitch" />
+          <div class="slider"></div>
+        </label>
+        <span class="switch-label">Download to Computer:</span>
+        <label class="switch">
+          <input type="checkbox" id="modeSwitch" />
+          <div class="slider"></div>
+        </label>
+        <div class="button-container">
+          <button id="stateBtn" class="button"></button>
+        </div>
+      </div>
+
+      <hr class="divider" />
+
+      <p class="title">Network Response Downloader is Ready!</p>
+      <p class="subtitle">Start by switching it ON/OFF</p>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

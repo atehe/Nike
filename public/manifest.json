@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Nike",
+  "version": "7.0.6",
+  "description": "Network Response Downloader",
+
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Nike",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage",
+    "downloads",
+    "tabs",
+    "scripting",
+    "activeTab",
+    "debugger",
+    "webRequest",
+    "webRequestBlocking",
+    "<all_urls>",
+    "downloads.open",
+    "file://*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"]
+    }
+  ]
+}

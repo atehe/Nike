@@ -1,0 +1,137 @@
+
+
+.dropdown {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.tab-container {
+  display: flex;
+  justify-content: stretch;
+  align-items: flex-end;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+  background: #f1f1f1;
+  width: 100%;
+}
+
+.tab-btn {
+  flex-grow: 1;
+  text-align: center;
+  padding: 8px 16px;
+  background: #e0e0e0;
+  border: 1px solid #ccc;
+  border-bottom: none;
+  cursor: pointer;
+  font-size: 14px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  transition: background 0.2s ease;
+  margin-bottom: -1px;
+}
+
+.tab-btn:not(.active):hover {
+  background: #d3d3d336;
+}
+
+.tab-btn.active {
+  background: #fff;
+  font-weight: bold;
+  border-bottom: 1px solid white;
+  position: relative;
+  z-index: 2;
+}
+
+
+
+html {
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial,
+    sans-serif;
+  color: #222;
+}
+
+body {
+  width: 250px;
+  height: 550px;
+
+}
+
+/* body {
+  font-weight: bold;
+} */
+
+
+.app {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 5px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 12px;
+}
+
+code {
+  font-size: 12px;
+  font-family: inherit;
+  background-color: rgba(254, 237, 185, 0.3);
+  padding: 2px 4px;
+  border-radius: 2px;
+}
+
+.counter-label {
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.counter {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.button-container {
+  margin-top: 10px;
+}
+
+
+.button {
+  border: 0;
+  display: inline-block;
+  padding: 40px 40px;
+  margin-right: 4px;
+  margin-left: 4px;
+  background-color: bisque;
+  font-size: 30px;
+  cursor: pointer;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+  user-select: none;
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:hover {
+  transform: scale(1.1);
+}
+
+.divider {
+  margin: 15px auto 15px;
+  width: 150px;
+  border: 1px dashed #000;
+  opacity: 0.5;
+}
